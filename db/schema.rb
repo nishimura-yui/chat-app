@@ -12,7 +12,7 @@
 
 ActiveRecord::Schema[7.1].define(version: 2026_06_02_070050) do
   create_table "messages", charset: "utf8mb3", force: :cascade do |t|
-    t.string "confirmation_sent_at"
+    t.string "content"
     t.bigint "room_id", null: false
     t.bigint "user_id", null: false
     t.datetime "created_at", null: false
